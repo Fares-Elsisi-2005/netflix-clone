@@ -28,7 +28,7 @@ const Home = () => {
       </div>
       <div className="more-cards">
         <TitleCards title={"Blockbuster Movies"} category={"popular"}/>
-        <TitleCards title={"Only on Netflix"} category={"now_playing"}/>
+        <TitleCards title={"Only on moveieshup"} category={"now_playing"}/>
         <TitleCards title={"Upcoming"} category={"upcoming"}/>
         <TitleCards title={"Topics for you"} category={"top_rated"}/>
       </div>
