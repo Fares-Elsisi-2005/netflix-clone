@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react'
 import "./Navbar.css"
-import logo from "../../assets/logo.png"
+import logo from "../../assets/logo1.png"
 import search_icon from "../../assets/search_icon.svg"
 import bell_icon from "../../assets/bell_icon.svg"
 import profile_img from "../../assets/profile_img.png"
@@ -23,7 +23,7 @@ const Navbar = () => {
   return (
     <div ref={navRef} className='navbar'>
       <div className="navbar-left">
-        <img src={logo} alt="logo" />
+        <h2 style={{color:"#e50914"}}>runMovie</h2>
         <ul>
           <li>Home</li>
           <li>TV Shows</li>
@@ -41,7 +41,7 @@ const Navbar = () => {
           <img src={profile_img} alt="profile icon" className='profile' />
           <img src={caret_icon} alt="caret icon" />
           <div className="dropdown">
-            <p onClick={()=>{logout()}}>sign Out of Netflix</p>
+            <p onClick={()=>{logout()}}>sign Out  </p>
           </div>
 
         </div>

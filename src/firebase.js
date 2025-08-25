@@ -3,14 +3,16 @@ import { initializeApp } from "firebase/app";
 import { createUserWithEmailAndPassword, getAuth, signInWithEmailAndPassword, signOut } from "firebase/auth";
 import { addDoc, collection, getFirestore } from "firebase/firestore";
 import { toast } from "react-toastify";
+  
+ 
  
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: "netfliex-clone-5816e.firebaseapp.com",
-  projectId: "netfliex-clone-5816e",
-  storageBucket: "netfliex-clone-5816e.firebasestorage.app",
-  messagingSenderId: "788263384734",
-  appId: "1:788263384734:web:db1c22fdfbbc607cd7ad8f"
+  apiKey:import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: "runmovie-86a93.firebaseapp.com",
+  projectId: "runmovie-86a93",
+  storageBucket: "runmovie-86a93.firebasestorage.app",
+  messagingSenderId: "290829127297",
+  appId: "1:290829127297:web:c8e62c31b11eaa9469c780"
 };
 
 // Initialize Firebase

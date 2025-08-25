@@ -27,7 +27,7 @@ const Footer = () => {
         <li>Corporate Information</li>
         <li>Contact Us</li>
       </ul>
-      <p className='copyright-text'>&copy; ⚠️ This is a personal project demo. Not affiliated with Netflix.</p>
+      <p className='copyright-text'>&copy; ⚠️ This is a personal project demo. </p>
     </div>
   )
 }

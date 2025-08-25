@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import "./Login.css"
-import logo from "../../assets/logo.png"
+ 
 import { login, signup } from '../../firebase'
 import netflix_spinner from "../../assets/netflix_spinner.gif"
 
@@ -32,7 +32,7 @@ const Login = () => {
       <img src={netflix_spinner} alt="loading gif" />
     </div>:
     <div className='login'>
-      <img src={logo} alt="logo" className='login-logo' />
+       <h1 style={{color:"#e50914"}}>RUNMOVIE</h1>
       <div className="login-form">
         <h1>{signState}</h1>
         <form >
